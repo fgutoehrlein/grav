@@ -1,0 +1,11 @@
+state: enabled
+email: felix.gutoehrlein@hotmail.de
+fullname: VaFe
+title: Administrator
+access:
+  admin:
+    login: true
+    super: true
+  site:
+    login: true
+hashed_password: $2y$10$xwIiX1e2ie/JcTrs9cZig.G//MwwiwoQfFjzpUQ8JlUcKHhj1am.a

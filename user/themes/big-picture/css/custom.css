@@ -1,0 +1,72 @@
+/* Gesamter Abschnitt */
+section.rsvp-wrap {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 4rem 2rem !important;
+    border-radius: 20px;
+    max-width: 900px;
+    margin: 5rem auto;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Überschrift im Abschnitt */
+section.rsvp-wrap h2,
+section.rsvp-wrap h3 {
+    color: #333 !important;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* Hinweistext */
+section.rsvp-wrap p {
+    color: #555 !important;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Formfelder */
+section.rsvp-wrap .form-field {
+    margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+section.rsvp-wrap input[type="text"],
+section.rsvp-wrap input[type="email"],
+section.rsvp-wrap input[type="number"],
+section.rsvp-wrap select,
+section.rsvp-wrap textarea {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: #fff;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Textarea */
+section.rsvp-wrap textarea {
+    min-height: 130px;
+}
+
+/* Radio Buttons */
+section.rsvp-wrap .radio {
+    margin-bottom: 0.5rem;
+}
+
+/* Submit Button */
+section.rsvp-wrap .button {
+    background: #ff4f70;
+    border: none !important;
+    border-radius: 50px;
+    padding: 0.9rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white !important;
+    display: inline-block;
+    margin-top: 1rem;
+    cursor: pointer;
+}
+
+section.rsvp-wrap .button:hover {
+    background: #ff6d88;
+}

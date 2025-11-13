@@ -1,0 +1,19 @@
+enabled: true
+from: vanessa.und.felix@heiraten.hier
+to: fes.pc-private@hotmail.com
+mailer:
+  engine: sendmail
+  smtp:
+    server: smtp.mail.outlook.com
+    port: 587
+    encryption: tls
+    user: fes.pc-private@hotmail.com
+    password: ChipsfrischFespc32134!
+  sendmail:
+    bin: '/usr/sbin/sendmail -bs'
+content_type: text/html
+debug: false
+cc: null
+bcc: null
+reply_to: null
+body: null

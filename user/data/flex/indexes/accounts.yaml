@@ -1,0 +1,9 @@
+version: '1.2'
+timestamp: 1763064594
+count: 1
+index:
+  admin:
+    storage_key: admin
+    storage_timestamp: 1763064594
+    key: admin
+    email: felix.gutoehrlein@hotmail.de
